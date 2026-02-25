@@ -1,0 +1,12 @@
+{
+  "id": "todoPlugin",
+  "name": "Todo List",
+  "description": "A simple todo list widget for the status bar",
+  "version": "1.0.0",
+  "author": "Obmutescence",
+  "component": "./TodoWidget.qml",
+  "icon": "check_box",
+  "requires_dms": ">=1.4.0",
+  "license": "MIT",
+  "permissions": ["settings_read", "settings_write"]
+}
